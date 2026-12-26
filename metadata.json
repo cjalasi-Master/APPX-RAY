@@ -1,0 +1,6 @@
+{
+  "name": "Appx Ray",
+  "description": "Android application inspection, static APK analysis, network pathway mapping, SDK auditing, AI code explanation, and project reconstruction studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

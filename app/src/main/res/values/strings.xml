@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Appx Ray</string>
+    <string name="app_tagline">Android Inspection &amp; Reconstruction Studio</string>
+    <string name="vpn_channel_name">Network Metadata Monitor</string>
+    <string name="vpn_channel_desc">Shows when optional user-consented network metadata monitoring is active.</string>
+    <string name="vpn_notif_title">Appx Ray monitoring active</string>
+    <string name="vpn_notif_text">Observing metadata only — TLS payloads are never decrypted.</string>
+    <string name="action_stop">Stop</string>
+    <string name="nav_open_drawer">Open navigation menu</string>
+    <string name="nav_back">Navigate back</string>
+    <string name="cd_hero_banner">Appx Ray X-ray schematic studio banner</string>
+    <string name="cd_empty_workspace">Empty analysis workspace</string>
+    <string name="cd_app_icon">Application icon</string>
+    <string name="error_no_app_selected">Select an installed app or import an APK to begin inspection.</string>
+    <string name="error_import_failed">Unable to read the selected APK file.</string>
+    <string name="msg_export_success">Report exported successfully.</string>
+    <string name="msg_export_failed">Export failed. Please try again.</string>
+    <string name="legal_notice">Appx Ray analyses only legally accessible components of apps you own or are authorised to examine. Original APKs are never modified, signing keys are never copied, and TLS encryption or DRM protections are never bypassed.</string>
+</resources>
